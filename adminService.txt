@@ -1,5 +1,5 @@
 add and remove users
-change the roles
+lite 
 
 manage database.
 closing the connection.
