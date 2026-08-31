@@ -3,7 +3,3 @@ change the roles
 
 manage database.
 closing the connection.
-
-login .
-change1
-chnage2 in my database.
