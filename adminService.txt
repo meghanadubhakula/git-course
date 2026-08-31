@@ -2,4 +2,4 @@ add and remove users
 change the roles
 
 manage database.
-closing the connection.
+closing the database connection.
